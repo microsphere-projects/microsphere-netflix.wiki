@@ -11,6 +11,12 @@ Welcome to the **microsphere-netflix** wiki! This documentation is auto-generate
 
 ## Modules
 
+### microsphere-netflix-eureka-client-core
+
+**`io.microsphere.netflix.eureka.client`**
+
+- 📦 [CompositePreRegistrationHandler](io-microsphere-netflix-eureka-client-CompositePreRegistrationHandler) - Class - Since 1.0.0
+
 ### microsphere-netflix-eureka-client-spring-cloud
 
 **`io.microsphere.netflix.eureka.client.spring.cloud.autoconfigure`**
@@ -18,13 +24,26 @@ Welcome to the **microsphere-netflix** wiki! This documentation is auto-generate
 - 📦 [EnhancedEurekaClientAutoConfiguration](io-microsphere-netflix-eureka-client-spring-cloud-autoconfigure-EnhancedEurekaClientAutoConfiguration) - Class - Since 1.0.0
 - 📦 [MultipleEurekaClientAutoConfiguration](io-microsphere-netflix-eureka-client-spring-cloud-autoconfigure-MultipleEurekaClientAutoConfiguration) - Class - Since 1.0.0
 
+**`io.microsphere.netflix.eureka.client.spring.cloud.bean`**
+
+- 📦 [AbstractDiscoveryClientOptionalArgsBeanPostProcessor](io-microsphere-netflix-eureka-client-spring-cloud-bean-AbstractDiscoveryClientOptionalArgsBeanPostProcessor) - Class - Since 1.0.0
+
 **`io.microsphere.netflix.eureka.client.spring.cloud.condition`**
 
+- 🏷️ [ConditionalOnEurekaClientAvailable](io-microsphere-netflix-eureka-client-spring-cloud-condition-ConditionalOnEurekaClientAvailable) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnEurekaClientEnabled](io-microsphere-netflix-eureka-client-spring-cloud-condition-ConditionalOnEurekaClientEnabled) - Annotation - Since 1.0.0
 
 **`io.microsphere.netflix.eureka.client.spring.cloud.constants`**
 
 - 🔌 [EurekaClientConstants](io-microsphere-netflix-eureka-client-spring-cloud-constants-EurekaClientConstants) - Interface - Since 1.0.0
+
+**`io.microsphere.netflix.eureka.client.spring.cloud.context`**
+
+- 📦 [EurekaClientApplicationContextInitializer](io-microsphere-netflix-eureka-client-spring-cloud-context-EurekaClientApplicationContextInitializer) - Class - Since 1.0.0
+
+**`io.microsphere.netflix.eureka.client.spring.cloud.event`**
+
+- 📦 [PropagatingEurekaEventListener](io-microsphere-netflix-eureka-client-spring-cloud-event-PropagatingEurekaEventListener) - Class - Since 1.0.0
 
 ### microsphere-netflix-eureka-server-spring-cloud
 
