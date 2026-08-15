@@ -1,10 +1,10 @@
-# microsphere-netflix - API Documentation
+# Microsphere Netflix - API Documentation
 
-Welcome to the **microsphere-netflix** wiki! This documentation is auto-generated from the project source code and provides detailed information about each Java component.
+Welcome to the **Microsphere Netflix** wiki! This documentation is auto-generated from the project source code and provides detailed information about each Java component.
 
 ## Project Information
 
-- **Current Version:** `0.1.0-SNAPSHOT`
+- **Current Version:** `0.2.0-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-netflix](https://github.com/microsphere-projects/microsphere-netflix)
@@ -44,6 +44,20 @@ Welcome to the **microsphere-netflix** wiki! This documentation is auto-generate
 **`io.microsphere.netflix.eureka.client.spring.cloud.event`**
 
 - 📦 [PropagatingEurekaEventListener](io-microsphere-netflix-eureka-client-spring-cloud-event-PropagatingEurekaEventListener) - Class - Since 1.0.0
+
+### microsphere-netflix-eureka-commons
+
+**`io.microsphere.netflix.eureka.client.constants`**
+
+- 🔌 [PropertyConstants](io-microsphere-netflix-eureka-client-constants-PropertyConstants) - Interface - Since 1.0.0
+
+**`io.microsphere.netflix.eureka.commons.constants`**
+
+- 🔌 [PropertyConstants](io-microsphere-netflix-eureka-commons-constants-PropertyConstants) - Interface - Since 1.0.0
+
+**`io.microsphere.netflix.eureka.server.constants`**
+
+- 🔌 [PropertyConstants](io-microsphere-netflix-eureka-server-constants-PropertyConstants) - Interface - Since 1.0.0
 
 ### microsphere-netflix-eureka-server-spring-cloud
 

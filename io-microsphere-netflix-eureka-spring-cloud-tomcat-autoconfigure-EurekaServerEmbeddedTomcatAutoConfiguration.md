@@ -19,7 +19,7 @@ public class EurekaServerEmbeddedTomcatAutoConfiguration implements EmbeddedValu
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.1.0-SNAPSHOT`
+- **Current Project Version:** `0.2.0-SNAPSHOT`
 
 ## Version Compatibility
 
