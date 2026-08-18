@@ -55,19 +55,15 @@ Welcome to the **Microsphere Netflix** wiki! This documentation is auto-generate
 
 - 🔌 [PropertyConstants](io-microsphere-netflix-eureka-commons-constants-PropertyConstants) - Interface - Since 1.0.0
 
-**`io.microsphere.netflix.eureka.server.constants`**
-
-- 🔌 [PropertyConstants](io-microsphere-netflix-eureka-server-constants-PropertyConstants) - Interface - Since 1.0.0
-
 ### microsphere-netflix-eureka-server-spring-cloud
+
+**`io.microsphere.netflix.eureka.spring.cloud`**
+
+- 📦 [EurekaServerProperties](io-microsphere-netflix-eureka-spring-cloud-EurekaServerProperties) - Class - Since 1.0.0
 
 **`io.microsphere.netflix.eureka.spring.cloud.tomcat.autoconfigure`**
 
-- 📦 [EurekaServerEmbeddedTomcatAutoConfiguration](io-microsphere-netflix-eureka-spring-cloud-tomcat-autoconfigure-EurekaServerEmbeddedTomcatAutoConfiguration) - Class - Since 1.0.0
-
-**`io.microsphere.netflix.eureka.spring.cloud.tomcat.servlet`**
-
-- 📦 [ReplicatedInstanceServletContainerInitializer](io-microsphere-netflix-eureka-spring-cloud-tomcat-servlet-ReplicatedInstanceServletContainerInitializer) - Class - Since 1.0.0
+- 📦 [TomcatEurekaServerReplicationAutoConfiguration](io-microsphere-netflix-eureka-spring-cloud-tomcat-autoconfigure-TomcatEurekaServerReplicationAutoConfiguration) - Class
 
 **`io.microsphere.netflix.eureka.spring.cloud.tomcat.servlet.listener`**
 

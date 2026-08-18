@@ -59,16 +59,16 @@ import io.microsphere.netflix.eureka.spring.cloud.tomcat.servlet.listener.Eureka
 
 | Method | Description |
 |--------|-------------|
-| `init` |  |
-| `isEurekaServerContextAttributeName` |  |
-| `getEurekaServerContext` |  |
-| `getEurekaServerListener` |  |
 | `contextInitialized` |  |
 | `contextDestroyed` |  |
 | `deregister` |  |
 | `onEurekaInstanceRegisteredEvent` |  |
 | `onEurekaInstanceCanceledEvent` |  |
 | `onEurekaInstanceRenewedEvent` |  |
+
+## See Also
+
+- `ReplicatedInstanceListener`
 
 ---
 

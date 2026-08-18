@@ -1,24 +1,22 @@
-# EurekaServerEmbeddedTomcatAutoConfiguration
+# TomcatEurekaServerReplicationAutoConfiguration
 
-**Type:** `Class` | **Module:** `microsphere-netflix-eureka-server-spring-cloud` | **Package:** `io.microsphere.netflix.eureka.spring.cloud.tomcat.autoconfigure` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-netflix-eureka-server-spring-cloud` | **Package:** `io.microsphere.netflix.eureka.spring.cloud.tomcat.autoconfigure`
 
-> **Source:** [`microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/spring/cloud/tomcat/autoconfigure/EurekaServerEmbeddedTomcatAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-netflix/blob/main/microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/spring/cloud/tomcat/autoconfigure/EurekaServerEmbeddedTomcatAutoConfiguration.java)
+> **Source:** [`microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/spring/cloud/tomcat/autoconfigure/TomcatEurekaServerReplicationAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-netflix/blob/main/microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/spring/cloud/tomcat/autoconfigure/TomcatEurekaServerReplicationAutoConfiguration.java)
 
 ## Overview
 
-Eureka Server Tomcat `Configuration @Configuration`
+`TomcatEurekaServerReplicationAutoConfiguration` is a class in the `io.microsphere.netflix.eureka.spring.cloud.tomcat.autoconfigure` package of the `microsphere-netflix-eureka-server-spring-cloud` module.
 
 ### Declaration
 
 ```java
-public class EurekaServerEmbeddedTomcatAutoConfiguration implements EmbeddedValueResolverAware, BeanClassLoaderAware,
+public class TomcatEurekaServerReplicationAutoConfiguration implements EmbeddedValueResolverAware, BeanClassLoaderAware,
 ```
-
-**Author:** Mercy
 
 ## Version Information
 
-- **Introduced in:** `1.0.0`
+- **Introduced in:** `0.2.0-SNAPSHOT` (current)
 - **Current Project Version:** `0.2.0-SNAPSHOT`
 
 ## Version Compatibility
@@ -50,7 +48,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.netflix.eureka.spring.cloud.tomcat.autoconfigure.EurekaServerEmbeddedTomcatAutoConfiguration;
+import io.microsphere.netflix.eureka.spring.cloud.tomcat.autoconfigure.TomcatEurekaServerReplicationAutoConfiguration;
 ```
 
 ## API Reference
@@ -69,11 +67,6 @@ import io.microsphere.netflix.eureka.spring.cloud.tomcat.autoconfigure.EurekaSer
 | `attributeAdded` |  |
 | `attributeRemoved` |  |
 | `attributeReplaced` |  |
-
-## See Also
-
-- `ServletWebServerFactoryAutoConfiguration`
-- `TomcatServletWebServerFactory`
 
 ---
 

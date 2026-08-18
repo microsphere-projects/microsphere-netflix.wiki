@@ -19,11 +19,10 @@
 
 - [PropertyConstants](io-microsphere-netflix-eureka-client-constants-PropertyConstants)
 - [PropertyConstants](io-microsphere-netflix-eureka-commons-constants-PropertyConstants)
-- [PropertyConstants](io-microsphere-netflix-eureka-server-constants-PropertyConstants)
 
 **netflix-eureka-server-spring-cloud**
 
-- [EurekaServerEmbeddedTomcatAutoConfiguration](io-microsphere-netflix-eureka-spring-cloud-tomcat-autoconfigure-EurekaServerEmbeddedTomcatAutoConfiguration)
 - [EurekaServerListener](io-microsphere-netflix-eureka-spring-cloud-tomcat-servlet-listener-EurekaServerListener)
+- [EurekaServerProperties](io-microsphere-netflix-eureka-spring-cloud-EurekaServerProperties)
 - [ReplicatedInstanceListener](io-microsphere-netflix-eureka-spring-cloud-tomcat-servlet-listener-ReplicatedInstanceListener)
-- [ReplicatedInstanceServletContainerInitializer](io-microsphere-netflix-eureka-spring-cloud-tomcat-servlet-ReplicatedInstanceServletContainerInitializer)
+- [TomcatEurekaServerReplicationAutoConfiguration](io-microsphere-netflix-eureka-spring-cloud-tomcat-autoconfigure-TomcatEurekaServerReplicationAutoConfiguration)

@@ -15,7 +15,7 @@ Replicated Instance Listener implements
 ### Declaration
 
 ```java
-public class ReplicatedInstanceListener implements ServletContextListener, ServletContextAttributeListener, ChannelListener
+public class ReplicatedInstanceListener implements ServletContextListener, ChannelListener
 ```
 
 **Author:** Mercy
@@ -64,15 +64,13 @@ import io.microsphere.netflix.eureka.spring.cloud.tomcat.servlet.listener.Replic
 | Method | Description |
 |--------|-------------|
 | `contextInitialized` |  |
-| `attributeAdded` |  |
-| `attributeRemoved` |  |
-| `attributeReplaced` |  |
 | `contextDestroyed` |  |
 | `messageReceived` |  |
 | `accept` |  |
 
 ## See Also
 
+- `EurekaServerListener`
 - `ServletContextListener`
 - `ServletContextAttributeListener`
 - `ChannelListener`
