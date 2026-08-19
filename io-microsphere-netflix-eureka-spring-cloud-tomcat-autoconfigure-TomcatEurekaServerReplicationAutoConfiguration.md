@@ -58,11 +58,10 @@ import io.microsphere.netflix.eureka.spring.cloud.tomcat.autoconfigure.TomcatEur
 | Method | Description |
 |--------|-------------|
 | `installSimpleTcpClusterCustomizer` |  |
-| `destroy` |  |
 | `setEmbeddedValueResolver` |  |
 | `setBeanClassLoader` |  |
-| `setBeanName` |  |
 | `objectMadePrimary` |  |
+| `destroy` |  |
 | `onStartup` |  |
 | `attributeAdded` |  |
 | `attributeRemoved` |  |

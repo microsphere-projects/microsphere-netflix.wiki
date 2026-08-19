@@ -65,6 +65,7 @@ import io.microsphere.netflix.eureka.spring.cloud.tomcat.servlet.listener.Replic
 |--------|-------------|
 | `contextInitialized` |  |
 | `contextDestroyed` |  |
+| `stop` |  |
 | `messageReceived` |  |
 | `accept` |  |
 

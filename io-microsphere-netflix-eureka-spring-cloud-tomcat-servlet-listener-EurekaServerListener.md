@@ -11,7 +11,7 @@ Customized EurekaServer Listener
 ### Declaration
 
 ```java
-public class EurekaServerListener implements ServletContextListener
+public class EurekaServerListener implements ServletContextListener, DisposableBean
 ```
 
 **Author:** Mercy
@@ -61,6 +61,7 @@ import io.microsphere.netflix.eureka.spring.cloud.tomcat.servlet.listener.Eureka
 |--------|-------------|
 | `contextInitialized` |  |
 | `contextDestroyed` |  |
+| `destroy` |  |
 | `deregister` |  |
 | `onEurekaInstanceRegisteredEvent` |  |
 | `onEurekaInstanceCanceledEvent` |  |
