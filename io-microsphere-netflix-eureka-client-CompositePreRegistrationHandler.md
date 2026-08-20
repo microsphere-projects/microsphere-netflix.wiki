@@ -1,8 +1,8 @@
 # CompositePreRegistrationHandler
 
-**Type:** `Class` | **Module:** `microsphere-netflix-eureka-client-core` | **Package:** `io.microsphere.netflix.eureka.client` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-netflix-eureka-client` | **Package:** `io.microsphere.netflix.eureka.client` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-netflix-eureka-client-core/src/main/java/io/microsphere/netflix/eureka/client/CompositePreRegistrationHandler.java`](https://github.com/microsphere-projects/microsphere-netflix/blob/main/microsphere-netflix-eureka-client-core/src/main/java/io/microsphere/netflix/eureka/client/CompositePreRegistrationHandler.java)
+> **Source:** [`microsphere-netflix-eureka-client/src/main/java/io/microsphere/netflix/eureka/client/CompositePreRegistrationHandler.java`](https://github.com/microsphere-projects/microsphere-netflix/blob/main/microsphere-netflix-eureka-client/src/main/java/io/microsphere/netflix/eureka/client/CompositePreRegistrationHandler.java)
 
 ## Overview
 
@@ -40,7 +40,7 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-netflix-eureka-client-core</artifactId>
+    <artifactId>microsphere-netflix-eureka-client</artifactId>
     <version>${microsphere-netflix.version}</version>
 </dependency>
 ```

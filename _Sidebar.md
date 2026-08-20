@@ -1,6 +1,6 @@
 **[Home](Home)**
 
-**netflix-eureka-client-core**
+**netflix-eureka-client**
 
 - [CompositePreRegistrationHandler](io-microsphere-netflix-eureka-client-CompositePreRegistrationHandler)
 

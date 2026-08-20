@@ -11,7 +11,7 @@ Welcome to the **Microsphere Netflix** wiki! This documentation is auto-generate
 
 ## Modules
 
-### microsphere-netflix-eureka-client-core
+### microsphere-netflix-eureka-client
 
 **`io.microsphere.netflix.eureka.client`**
 
