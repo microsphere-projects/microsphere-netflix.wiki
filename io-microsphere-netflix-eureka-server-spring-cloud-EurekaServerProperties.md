@@ -1,8 +1,8 @@
 # EurekaServerProperties
 
-**Type:** `Class` | **Module:** `microsphere-netflix-eureka-server-spring-cloud` | **Package:** `io.microsphere.netflix.eureka.spring.cloud` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-netflix-eureka-server-spring-cloud` | **Package:** `io.microsphere.netflix.eureka.server.spring.cloud` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/spring/cloud/EurekaServerProperties.java`](https://github.com/microsphere-projects/microsphere-netflix/blob/main/microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/spring/cloud/EurekaServerProperties.java)
+> **Source:** [`microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/server/spring/cloud/EurekaServerProperties.java`](https://github.com/microsphere-projects/microsphere-netflix/blob/main/microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/server/spring/cloud/EurekaServerProperties.java)
 
 ## Overview
 
@@ -50,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.netflix.eureka.spring.cloud.EurekaServerProperties;
+import io.microsphere.netflix.eureka.server.spring.cloud.EurekaServerProperties;
 ```
 
 ## API Reference

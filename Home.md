@@ -55,20 +55,26 @@ Welcome to the **Microsphere Netflix** wiki! This documentation is auto-generate
 
 - 🔌 [PropertyConstants](io-microsphere-netflix-eureka-commons-constants-PropertyConstants) - Interface - Since 1.0.0
 
+### microsphere-netflix-eureka-server
+
+**`io.microsphere.netflix.eureka.server.bootstrap`**
+
+- 📦 [EurekaServerApplication](io-microsphere-netflix-eureka-server-bootstrap-EurekaServerApplication) - Class
+
 ### microsphere-netflix-eureka-server-spring-cloud
 
-**`io.microsphere.netflix.eureka.spring.cloud`**
+**`io.microsphere.netflix.eureka.server.spring.cloud`**
 
-- 📦 [EurekaServerProperties](io-microsphere-netflix-eureka-spring-cloud-EurekaServerProperties) - Class - Since 1.0.0
+- 📦 [EurekaServerProperties](io-microsphere-netflix-eureka-server-spring-cloud-EurekaServerProperties) - Class - Since 1.0.0
 
-**`io.microsphere.netflix.eureka.spring.cloud.tomcat.autoconfigure`**
+**`io.microsphere.netflix.eureka.server.spring.cloud.tomcat.autoconfigure`**
 
-- 📦 [TomcatEurekaServerReplicationAutoConfiguration](io-microsphere-netflix-eureka-spring-cloud-tomcat-autoconfigure-TomcatEurekaServerReplicationAutoConfiguration) - Class
+- 📦 [TomcatEurekaServerReplicationAutoConfiguration](io-microsphere-netflix-eureka-server-spring-cloud-tomcat-autoconfigure-TomcatEurekaServerReplicationAutoConfiguration) - Class
 
-**`io.microsphere.netflix.eureka.spring.cloud.tomcat.servlet.listener`**
+**`io.microsphere.netflix.eureka.server.spring.cloud.tomcat.servlet.listener`**
 
-- 📦 [EurekaServerListener](io-microsphere-netflix-eureka-spring-cloud-tomcat-servlet-listener-EurekaServerListener) - Class - Since 1.0.0
-- 📦 [ReplicatedInstanceListener](io-microsphere-netflix-eureka-spring-cloud-tomcat-servlet-listener-ReplicatedInstanceListener) - Class - Since 1.0.0
+- 📦 [EurekaServerListener](io-microsphere-netflix-eureka-server-spring-cloud-tomcat-servlet-listener-EurekaServerListener) - Class - Since 1.0.0
+- 📦 [ReplicatedInstanceListener](io-microsphere-netflix-eureka-server-spring-cloud-tomcat-servlet-listener-ReplicatedInstanceListener) - Class - Since 1.0.0
 
 ## Quick Links
 

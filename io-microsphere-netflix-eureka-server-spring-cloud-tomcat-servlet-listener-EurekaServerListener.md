@@ -1,21 +1,17 @@
-# ReplicatedInstanceListener
+# EurekaServerListener
 
-**Type:** `Class` | **Module:** `microsphere-netflix-eureka-server-spring-cloud` | **Package:** `io.microsphere.netflix.eureka.spring.cloud.tomcat.servlet.listener` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-netflix-eureka-server-spring-cloud` | **Package:** `io.microsphere.netflix.eureka.server.spring.cloud.tomcat.servlet.listener` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/spring/cloud/tomcat/servlet/listener/ReplicatedInstanceListener.java`](https://github.com/microsphere-projects/microsphere-netflix/blob/main/microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/spring/cloud/tomcat/servlet/listener/ReplicatedInstanceListener.java)
+> **Source:** [`microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/server/spring/cloud/tomcat/servlet/listener/EurekaServerListener.java`](https://github.com/microsphere-projects/microsphere-netflix/blob/main/microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/server/spring/cloud/tomcat/servlet/listener/EurekaServerListener.java)
 
 ## Overview
 
-Replicated Instance Listener implements
-
-    - `ServletContextListener`
-    - `ServletContextAttributeListener`
-    - `ChannelListener`
+Customized EurekaServer Listener
 
 ### Declaration
 
 ```java
-public class ReplicatedInstanceListener implements ServletContextListener, ChannelListener
+public class EurekaServerListener implements ServletContextListener, DisposableBean
 ```
 
 **Author:** Mercy
@@ -54,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.netflix.eureka.spring.cloud.tomcat.servlet.listener.ReplicatedInstanceListener;
+import io.microsphere.netflix.eureka.server.spring.cloud.tomcat.servlet.listener.EurekaServerListener;
 ```
 
 ## API Reference
@@ -65,16 +61,15 @@ import io.microsphere.netflix.eureka.spring.cloud.tomcat.servlet.listener.Replic
 |--------|-------------|
 | `contextInitialized` |  |
 | `contextDestroyed` |  |
-| `stop` |  |
-| `messageReceived` |  |
-| `accept` |  |
+| `destroy` |  |
+| `deregister` |  |
+| `onEurekaInstanceRegisteredEvent` |  |
+| `onEurekaInstanceCanceledEvent` |  |
+| `onEurekaInstanceRenewedEvent` |  |
 
 ## See Also
 
-- `EurekaServerListener`
-- `ServletContextListener`
-- `ServletContextAttributeListener`
-- `ChannelListener`
+- `ReplicatedInstanceListener`
 
 ---
 

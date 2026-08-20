@@ -1,12 +1,12 @@
 # TomcatEurekaServerReplicationAutoConfiguration
 
-**Type:** `Class` | **Module:** `microsphere-netflix-eureka-server-spring-cloud` | **Package:** `io.microsphere.netflix.eureka.spring.cloud.tomcat.autoconfigure`
+**Type:** `Class` | **Module:** `microsphere-netflix-eureka-server-spring-cloud` | **Package:** `io.microsphere.netflix.eureka.server.spring.cloud.tomcat.autoconfigure`
 
-> **Source:** [`microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/spring/cloud/tomcat/autoconfigure/TomcatEurekaServerReplicationAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-netflix/blob/main/microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/spring/cloud/tomcat/autoconfigure/TomcatEurekaServerReplicationAutoConfiguration.java)
+> **Source:** [`microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/server/spring/cloud/tomcat/autoconfigure/TomcatEurekaServerReplicationAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-netflix/blob/main/microsphere-netflix-eureka-server-spring-cloud/src/main/java/io/microsphere/netflix/eureka/server/spring/cloud/tomcat/autoconfigure/TomcatEurekaServerReplicationAutoConfiguration.java)
 
 ## Overview
 
-`TomcatEurekaServerReplicationAutoConfiguration` is a class in the `io.microsphere.netflix.eureka.spring.cloud.tomcat.autoconfigure` package of the `microsphere-netflix-eureka-server-spring-cloud` module.
+`TomcatEurekaServerReplicationAutoConfiguration` is a class in the `io.microsphere.netflix.eureka.server.spring.cloud.tomcat.autoconfigure` package of the `microsphere-netflix-eureka-server-spring-cloud` module.
 
 ### Declaration
 
@@ -48,7 +48,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.netflix.eureka.spring.cloud.tomcat.autoconfigure.TomcatEurekaServerReplicationAutoConfiguration;
+import io.microsphere.netflix.eureka.server.spring.cloud.tomcat.autoconfigure.TomcatEurekaServerReplicationAutoConfiguration;
 ```
 
 ## API Reference
