@@ -61,6 +61,11 @@ import io.microsphere.netflix.eureka.client.spring.cloud.autoconfigure.EnhancedE
 |--------|-------------|
 | `onRegistrationPreRegisteredEvent` |  |
 
+## See Also
+
+- `org.springframework.cloud.netflix.eureka.EurekaClientAutoConfiguration`
+- `org.springframework.cloud.netflix.eureka.config.DiscoveryClientOptionalArgsConfiguration`
+
 ---
 
 *This documentation was auto-generated from the source code of [microsphere-netflix](https://github.com/microsphere-projects/microsphere-netflix).*
