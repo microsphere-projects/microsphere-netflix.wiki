@@ -68,6 +68,17 @@ import io.microsphere.netflix.eureka.server.spring.cloud.tomcat.servlet.listener
 | `stop` |  |
 | `messageReceived` |  |
 | `accept` |  |
+| `get` | Get the `ReplicatedInstanceListener` from the `ServletContext` |
+
+### Method Details
+
+#### `get`
+
+```java
+public static ReplicatedInstanceListener get(ServletContext servletContext)
+```
+
+Get the `ReplicatedInstanceListener` from the `ServletContext`
 
 ## See Also
 
