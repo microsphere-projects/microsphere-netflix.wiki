@@ -68,6 +68,8 @@ import io.microsphere.netflix.eureka.server.spring.cloud.tomcat.servlet.listener
 | `stop` |  |
 | `messageReceived` |  |
 | `accept` |  |
+| `getRegistry` |  |
+| `getEurekaServerContext` |  |
 | `get` | Get the `ReplicatedInstanceListener` from the `ServletContext` |
 
 ### Method Details
